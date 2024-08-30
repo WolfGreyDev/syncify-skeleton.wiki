@@ -1,5 +1,3 @@
-# Configuring Syncify with Dawn (or Legacy Javascript)
-
 Syncify doesn't support legacy javascript very well as it expects you to covert your scripts to modern practices. This however presents a problem when using Shopify's Dawn theme, as Shopify's javascript techniques do not play nicely with Syncify. During Syncify's build process, these scripts are transformed using [esbuild](https://esbuild.github.io/) and by the end of the build, the javascript output is a jumbled mess (not esbuild's fault). As such, the theme will now spit out errors in the browser for almost every script.
 
 The recomendation from Syncify is that we whip these javascript files into shape, but who's got time for that.
