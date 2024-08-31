@@ -53,4 +53,4 @@ That's it
 
 We're essentially running another build process after the Syncify build operation. We do almost all the same things as the Syncify build except we manually control the minify'ing behavior. By setting `minifyIdentifiers: false`, we're telling esbuild to not change the variable and function names in the dawn scripts.
 
-This process is running esbuild twice and technically speaking, is an optimized workflow. However, compared to another solution utilizing Webpack and Syncify, this is much faster and seamless. And honestly, if it works, it works.
+This process is running esbuild twice and technically speaking, is not an optimized workflow. However, compared to another solution utilizing Webpack and Syncify, this is much faster and seamless. And honestly, if it works, it works.
